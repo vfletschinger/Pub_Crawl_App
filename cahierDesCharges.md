@@ -1,94 +1,94 @@
-# Cahier des Charges
-### Objectifs pédagogiques
+# Specifications
+### Educational objectives
 
-Les objectifs pédagogiques du projet sont :
-- la découverte des lieux de sociabilisation nocturne en milieu urbain
-	l’application permet de découvrir de nouveaux endroits de sociabilisation et donc de nouvelles personnes pour possiblement élargir son cercle d’amis;
-- de mieux connaître les bars et établissements à proximité 
-	l’application peut proposer aux utilisateurs des bars dont ils ne connaissaient pas l'existence ou n’y sont tout simplement jamais allé; 
-- d'adopter des comportements responsables en soirée 
-	on rappelle aux utilisateurs que la consommation d’alcool doit être modérée, et que lorsqu'on boit on ne conduit pas ( l’utilisation des transports en commun est conseillé)
-- de se familiariser avec les différents types de bars
-	l’application peut proposer un bar qui peut se trouver en dehors des habitudes de l’utilisateur, ce qui amène à la découverte de bars dansant, à shot, karaoké, jeux de sociétés, …
-
-
-#### Références
-
--[Lien vers google maps](https://www.google.fr/maps) 
-
--[Lien vers les alcooliques anonymes](https://alcooliques-anonymes.fr/)
+The educational objectives of the project are:
+- discovering nighttime socializing venues in urban areas
+	the application lets you discover new socializing spots and therefore new people to possibly broaden your circle of friends;
+- getting to know the bars and establishments nearby better
+	the application can suggest to users bars they did not know existed or that they have simply never been to;
+- adopting responsible behavior during a night out
+	we remind users that alcohol consumption must be moderate, and that when you drink you do not drive (using public transport is recommended)
+- becoming familiar with the different types of bars
+	the application can suggest a bar that may fall outside the user's habits, which leads to discovering dancing bars, shot bars, karaoke, board games, ...
 
 
-### Description des fonctionnalités
+#### References
 
-Les fonctionnalités de l’application sont : 
-- le tirage au sort d’un bar parmi les 10 bars les plus proche
-- l’affichage des informations du bar (nom, adresse, heure d’ouverture, …)
-- lien renvoyant vers la page google maps du bar
-- affichage de l’historique des derniers bars choisis par la roulette 
-- l’application peut créer une boucle des bars pour votre prochain barathon
-- envoi d’une notification toutes les 30 minutes afin de rappeler de changer de bar (barathon)
+-[Link to google maps](https://www.google.fr/maps) 
+
+-[Link to alcoholics anonymous](https://alcooliques-anonymes.fr/)
 
 
-### Interface de l’application
-- **Message d’avertissement** :  
-  Lors du lancement de l’application, une fenêtre pop-up informe l’utilisateur que **l’abus d’alcool est dangereux pour la santé** et précise que **l’éditeur de l’application décline toute responsabilité quant aux actions des utilisateurs**.
-- **Navigation** :  
-  Une barre de navigation située en bas de l’écran permet d’accéder aux sections suivantes :
-  - **Accueil** (page principale)
-  - **Historique**
-  - **Création de circuit (Barathon)**
-  - **Profil utilisateur**
-- **Page principale (Accueil)** :  
-  Cette page contient une **roue interactive**. Lorsque l’utilisateur la fait tourner, un bar est sélectionné aléatoirement. Un pop-up s’affiche alors, présentant les **informations du bar sélectionné** : nom, adresse, et photo. Un bouton permet ensuite d’ouvrir directement l’itinéraire vers ce bar dans **Google Maps**.
-- **Page Historique** :  
-  Cette section affiche les derniers bars sélectionnés par la roue, accompagnés de leur **nom** et **photo**.  
-  Un bouton permet à l’utilisateur de **supprimer l’historique**.
-- **Page Profil utilisateur** :  
-  Cette page présente les **informations personnelles de l’utilisateur** : nom, prénom, nom d’utilisateur et adresse e-mail. Elle contient également :
-  - Un bouton pour **modifier le mot de passe**
-  - Un bouton pour **changer le nom d’utilisateur**
-- **Page Barathon** :  
-  Cette interface permet à l’utilisateur de **créer un circuit de bars** en spécifiant :
-  - Une heure de départ
-  - Un lieu de départ
-  - Le **nombre de bars** à inclure dans le circuit
-- **Page Paramètres** :  
-  Accessible depuis la page principale, cette page permet d’**activer ou désactiver les notifications**.
+### Description of the features
+
+The features of the application are: 
+- the random draw of a bar among the 10 closest bars
+- displaying the bar's information (name, address, opening hours, ...)
+- link redirecting to the bar's google maps page
+- displaying the history of the last bars chosen by the roulette 
+- the application can create a loop of bars for your next pub crawl
+- sending a notification every 30 minutes to remind you to change bars (pub crawl)
+
+
+### Application interface
+- **Warning message**:  
+  When the application is launched, a pop-up window informs the user that **alcohol abuse is dangerous for your health** and specifies that **the application's editor declines all responsibility for the actions of users**.
+- **Navigation**:  
+  A navigation bar located at the bottom of the screen provides access to the following sections:
+  - **Home** (main page)
+  - **History**
+  - **Circuit creation (Pub crawl)**
+  - **User profile**
+- **Main page (Home)**:  
+  This page contains an **interactive wheel**. When the user spins it, a bar is selected at random. A pop-up then appears, presenting the **information of the selected bar**: name, address, and photo. A button then lets you directly open the route to this bar in **Google Maps**.
+- **History page**:  
+  This section displays the last bars selected by the wheel, along with their **name** and **photo**.  
+  A button lets the user **delete the history**.
+- **User profile page**:  
+  This page presents the user's **personal information**: last name, first name, username and email address. It also contains:
+  - A button to **change the password**
+  - A button to **change the username**
+- **Pub crawl page**:  
+  This interface lets the user **create a bar circuit** by specifying:
+  - A start time
+  - A start location
+  - The **number of bars** to include in the circuit
+- **Settings page**:  
+  Accessible from the main page, this page lets you **enable or disable notifications**.
 
 
 
-#### Actions du joueur
+#### Player actions
 
-Les actions du joueur sont les suivantes : 
-- Cliquer sur un bouton pour lancer la roue 
-- Cliquer sur un bouton pour réinitialiser la localisation 
-- Cliquer sur un bouton pour créer un circuit avec des bars autour d'un lieu donné
-- Cliquer sur un bouton pour effacer l’historique
-- Peut modifier les paramètres de notifications
-- Peut modifier la ditance des bars grâce à une slide bar
-
-
-### Scénarios
-
-- Lors d’un barathon vous souhaitez changer de bar mais sans avoir à choisir ou à rechercher le prochain bar. Pas de soucis, GetDrunk est là pour ça. 
-- Vous avez prévu un barathon avec vos amis et ils vous ont désignés pour faire le circuit de la soirée mais vous n'avez ni la motivation ni la connaissance. En mettant le lieu de départ, l'heure prévue de départ et de fin, et le nombre de bars souhaités, GetDrunk vous créé un circuit et vous envoie une notification quand il est l'heure de changer de bar.
+The player's actions are as follows: 
+- Click a button to spin the wheel 
+- Click a button to reset the location 
+- Click a button to create a circuit with bars around a given location
+- Click a button to clear the history
+- Can modify the notification settings
+- Can modify the distance of the bars using a slider bar
 
 
-### Contraintes de développement
+### Scenarios
 
-- L’utilisation de Google Maps n’est pas ou peu possible (payant)
-- L’application doit être utilisable sur mobile
-- L’application doit contenir des informations de prévention contre les dangers (notamment ceux liés à l’alcool)
-
-
-### Fonctionnalités et scénarios avancés
+- During a pub crawl you want to change bars but without having to choose or search for the next bar. No problem, GetDrunk is here for that. 
+- You have planned a pub crawl with your friends and they have designated you to set up the route for the evening but you have neither the motivation nor the knowledge. By entering the start location, the planned start and end time, and the desired number of bars, GetDrunk creates a circuit for you and sends you a notification when it is time to change bars.
 
 
-- L’application doit avoir une fonctionnalité de création de circuit, elle créer à partir de votre localisation de départ, de la durée souhaitée et le nombre de bar que vous envisagé faire, un circuit de barathon avec des bars a proximité.
-- L’application vous envoie une notification toutes les X minutes (définis à l’avance) pour vous informer qu’il est temps de changer de bar avec l’adresse du prochain bar. 
-- Ajouter des bars en favoris
-- Faire une roulette avec les bars préférés de l’utilisateur
-- Mettre des retours haptiques lorque la roue tourne
-- choisir les bars en fonction de leur type et thème (bar à shot, bar dansant, ...)
-- un utilisateur doit attendre 15 minutes pour retourner la roue après l'avoir tournée
+### Development constraints
+
+- Using Google Maps is not possible or barely possible (paid)
+- The application must be usable on mobile
+- The application must contain prevention information against the dangers (particularly those related to alcohol)
+
+
+### Advanced features and scenarios
+
+
+- The application must have a circuit creation feature; from your starting location, the desired duration and the number of bars you plan to do, it creates a pub crawl circuit with nearby bars.
+- The application sends you a notification every X minutes (defined in advance) to inform you that it is time to change bars, with the address of the next bar. 
+- Add bars to favorites
+- Make a roulette with the user's favorite bars
+- Add haptic feedback when the wheel spins
+- choose bars according to their type and theme (shot bar, dancing bar, ...)
+- a user must wait 15 minutes to spin the wheel again after having spun it

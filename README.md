@@ -1,36 +1,36 @@
 # T4
 
-- Nom du groupe : barathoniens
-- Membres du groupe : Fletschinger Valentin, Choukroun--Balzan Lilou, Bischung Lilian, Vallet Luca
-- Liens vers les évaluations T4 :
-  - [fichier d'évaluation](Evaluation-T4.md)
+- Group name: barathoniens
+- Group members: Fletschinger Valentin, Choukroun--Balzan Lilou, Bischung Lilian, Vallet Luca
+- Links to the T4 evaluations:
+  - [evaluation file](Evaluation-T4.md)
 
-## Présentation du projet
+## Project presentation
 
-GetDrunk est une application mobile qui permet de recenser les 10 bars les plus proches de votre localisation et permet d'en choisir un aléatoirement au sein de cette liste.
+GetDrunk is a mobile application that lists the 10 bars closest to your location and lets you pick one at random from that list.
 
-### Captures d'écran
+### Screenshots
 
-| Version initiale de l'affichage                             | Écran B - La liste des personnages             | 
+| Initial version of the display                              | Screen B - The list of characters              | 
 |:-----------------------------------------------------------:|:----------------------------------------------:|
 |![](screenshots/screenshot_figma_ancien_design_2.png)        |![](screenshots/screenshot_figma_nouveau_design.png)|
 
-| Roulette : écran d'accueil                                  | Résultat de la roulette                        | 
+| Roulette: home screen                                       | Roulette result                                | 
 |:-----------------------------------------------------------:|:----------------------------------------------:|
 | ![](screenshots/tirageAuSort.jpg)                           | ![](screenshots/resultat.jpg)                  |
 
-| historique                                                  | Android studio                                 | 
+| history                                                     | Android studio                                 | 
 |:-----------------------------------------------------------:|:----------------------------------------------:|
 | ![](screenshots/historique.jpg)                             |![](screenshots/screen_android_studio.png)      |
 
 
 
-### Procédures d'installation et d'exécution
+### Installation and execution procedures
 
-- Autoriser les téléchargements externes ;
-- Télécharger le fichier apk [ici](https://git.unistra.fr/barathoniens/t4/-/raw/master/Build/GetDrunk.apk?inline=false)
-- Lancer l'application mobile.
+- Allow external downloads;
+- Download the apk file [here](https://git.unistra.fr/barathoniens/t4/-/raw/master/Build/GetDrunk.apk?inline=false)
+- Launch the mobile application.
 
-## Cahier des charges
+## Specifications
 
-Cliquez sur le [cahier des charges](cahierDesCharges.md) pour obtenir toutes les informations sur notre application.
+Click on the [specifications](cahierDesCharges.md) to get all the information about our application.
